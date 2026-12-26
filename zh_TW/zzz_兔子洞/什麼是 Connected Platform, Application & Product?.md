@@ -1,6 +1,7 @@
 
 SESIP方法論文件 v1.2 (GP_FST_070) 原文定義：
-Connected Platform:
+
+Connected Platform: <br>
 Combination of hardware and software that provides a runtime environment for a Connected Application. A Connected Platform implements security features and makes security services available to the Connected Application.
 
 Connected Application: 
