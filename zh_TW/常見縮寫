@@ -1,0 +1,20 @@
+## 常見縮寫
+
+| Abbreviation | Meaning | 中文解釋 |
+| :--- | :--- | :--- |
+| CB | Certification body | 負責核發安全認證與監督評估流程的第三方機構。 |
+| CC | Common Criteria | 國際通用的資訊安全評估標準（ISO/IEC 15408），用於評估產品安全性。 |
+| DTSec | Diabetes Technology Society | 糖尿病技術學會所制定的醫療設備網路安全標準。 |
+| PSA | Platform Security Architecture | 由 Arm 等推動的物聯網安全架構框架，提供安全設計與評估指南。 |
+| RoT | Root of Trust | 系統中受絕對信任的硬體或韌體基礎元件，作為所有安全功能的起點。 |
+| SAR | Security Assurance Requirement | 針對產品設計、開發與測試流程所要求的安全性保證規範。 |
+| SESIP | Security Evaluation Standard for IoT Platforms | 專為物聯網平台設計的模組化安全評估標準，可用於簡化重複驗證。 |
+| SFR | Security Functional Requirement | 定義評估標的必須具備哪些具體安全功能（如加密、身分驗證）的要求。 |
+| ST | Security Target | 描述評估標的之安全目標、威脅模型與所需符合安全要求的文件。 |
+| TOE | Target Of Evaluation | 本次安全評估所涵蓋的硬體、軟體、韌體或系統範圍。 |
+| TSF | TOE Security Functionality | 評估標的內負責執行所有安全功能與保護機制。 |
+| TSS | TOE Summary Specification | 說明評估標的如何具體實作各項安全功能要求（SFR）的摘要文件。 |
+
+#### 附註：
+原文對照請參考 Security Evaluation Standard for IoT Platforms (SESIP) Methodology Public Release v1.2 <br>
+後方中文解釋為個人筆記，並非翻譯至官方文件內容。
